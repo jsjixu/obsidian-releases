@@ -35383,5 +35383,12 @@
     "author": "Abdulkader Safi",
     "description": "A client and project CRM that stores everything as markdown notes in your vault and follows your theme. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abdulkader-safi/obsidian-crm-plugins"
+  },
+  {
+    "id": "inkclaw-sync",
+    "name": "InkClaw Sync",
+    "author": "InkClaw",
+    "description": "Sync notes you forwarded to InkClaw (auto-transcribed and polished) into your vault, with media attachments. Works on desktop and mobile.",
+    "repo": "jsjixu/obsidian-inkclaw-sync"
   }
 ]
